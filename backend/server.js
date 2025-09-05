@@ -20,6 +20,6 @@ require("./routes/stonk.routes")(app);
 const cryptoRoutes = require('./routes/crypto.routes');
 app.use('/api/crypto', cryptoRoutes);
 
-console.log("🚀 CCXT Integration routes loaded at /api/crypto");
+console.log(" CCXT Integration routes loaded at /api/crypto");
 
 app.listen(8000, () => console.log("Connected to port 8000"));

@@ -6,5 +6,6 @@ module.exports = (app) => {
     app.post("/api/auth/logout", UserController.logout);
     app.get("/api/auth/:userId", UserController.getOneUser);
     app.put("/api/auth/update/:userId", UserController.updateUser);
+    app.get("/api/users/profile", UserController.getProfile);
 }
 
